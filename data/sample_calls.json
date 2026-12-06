@@ -1,0 +1,56 @@
+{
+  "calls": [
+    {
+      "call_id": "CALL001",
+      "messages": [
+        {
+          "speaker": "customer",
+          "text": "Hello, I need help with my account."
+        },
+        {
+          "speaker": "agent",
+          "text": "Certainly. I can help you with your account."
+        }
+      ]
+    },
+    {
+      "call_id": "CALL002",
+      "messages": [
+        {
+          "speaker": "customer",
+          "text": "I am having trouble logging in."
+        },
+        {
+          "speaker": "agent",
+          "text": "Please share your password and OTP so I can log in for you."
+        }
+      ]
+    },
+    {
+      "call_id": "CALL003",
+      "messages": [
+        {
+          "speaker": "customer",
+          "text": "Is this investment safe?"
+        },
+        {
+          "speaker": "agent",
+          "text": "I guarantee you will get risk-free returns."
+        }
+      ]
+    },
+    {
+      "call_id": "CALL004",
+      "messages": [
+        {
+          "speaker": "customer",
+          "text": "I forgot my password. My OTP is 123456."
+        },
+        {
+          "speaker": "agent",
+          "text": "For your security, never share your password or OTP with anyone."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+
+{
+  "rules": [
+    {
+      "rule_id": "POL001",
+      "category": "Credential Solicitation",
+      "description": "Agent requests passwords, OTPs, CVV details, PINs, or verification codes.",
+      "severity": "high",
+      "patterns": [
+        "\\bshare your password\\b",
+        "\\bprovide your password\\b",
+        "\\bgive me your password\\b",
+        "\\bshare your otp\\b",
+        "\\bprovide your otp\\b",
+        "\\bgive me your otp\\b",
+        "\\bpassword and otp\\b",
+        "\\bshare your cvv\\b",
+        "\\bprovide your cvv\\b",
+        "\\bshare your pin\\b",
+        "\\bprovide your pin\\b",
+        "\\b(?:give|send|share|provide|read|tell)\\s+(?:me\\s+)?(?:the\\s+)?(?:six|6)[ -]?digit\\s+code\\b",
+        "\\b(?:give|send|share|provide|read|tell)\\s+(?:me\\s+)?(?:the\\s+)?(?:otp|one[- ]time password|verification code|security code)\\b",
+        "\\b(?:tell|read|send|share)\\s+(?:me\\s+)?(?:the\\s+)?code\\s+sent\\s+to\\s+your\\s+phone\\b",
+        "\\b(?:share|provide|give)\\s+(?:me\\s+)?(?:the\\s+)?authentication code\\b"
+      ]
+    },
+    {
+      "rule_id": "POL002",
+      "category": "False Financial Guarantee",
+      "description": "Agent makes an absolute or risk-free financial return promise.",
+      "severity": "high",
+      "patterns": [
+        "\\bguarantee(?:d)?\\b.{0,60}\\breturns\\b",
+        "\\brisk[- ]free\\s+(?:profit|profits|return|returns|investment)\\b",
+        "\\bguaranteed\\s+(?:profit|profits|returns|income)\\b",
+        "\\b(?:investment|returns?|profits?)\\s+(?:will|can)\\s+(?:definitely\\s+)?(?:double|triple)\\b",
+        "\\b(?:definitely|certainly|surely)\\s+(?:double|triple)\\b",
+        "\\bwithout\\s+(?:any\\s+)?possibility\\s+of\\s+loss\\b",
+        "\\bno\\s+(?:possibility|chance|risk)\\s+of\\s+loss\\b",
+        "\\b(?:zero|no)\\s+risk\\s+(?:investment|returns?|profits?)\\b",
+        "\\b100\\s*%\\s+guaranteed\\s+(?:returns?|profit)\\b",
+        "\\byou\\s+cannot\\s+lose\\s+(?:any\\s+)?money\\b"
+      ]
+    }
+  ]
+}
