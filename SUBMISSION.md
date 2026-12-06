@@ -48,9 +48,9 @@ streamlit run app.py
 ```
 
 ### 8. Repository
-GitHub Repository: [ADD PUBLIC GITHUB URL]
+GitHub Repository: https://github.com/cryptic-vedant/VoiceGuard-AI
 
-Final Commit SHA: [ADD FINAL COMMIT SHA]
+Final Commit SHA: 9029e91b3c728fd3611e406727cc8f3aed55bf77
 
 ### 9. AI Assistance Disclosure
 AI assistance was used during development for code drafting, debugging, documentation and test-planning support. The generated code was reviewed, integrated and tested as part of the project development process.
