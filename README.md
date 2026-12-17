@@ -156,4 +156,5 @@ These results use synthetic transcripts and measure validation and auditing. The
 
 ## Author
 
-Developed as a solution for the Yubi Engineering Campus Challenge.
+Developed as a solution for the Campus Recruitment Challenge.
+Vedant Tule
